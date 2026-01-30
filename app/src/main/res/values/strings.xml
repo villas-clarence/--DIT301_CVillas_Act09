@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Firebase Chat</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="logout">Logout</string>
+    <string name="send">Send</string>
+    <string name="type_message">Type a message...</string>
+    <string name="no_account">Don\'t have an account? Register</string>
+    <string name="have_account">Already have an account? Login</string>
+    <string name="login_anonymous">Continue as Guest</string>
+    <string name="chat_room">Chat Room</string>
+    <string name="loading">Loading...</string>
+    <string name="error_email">Please enter a valid email</string>
+    <string name="error_password">Password must be at least 6 characters</string>
+    <string name="error_login">Login failed. Please try again.</string>
+    <string name="error_register">Registration failed. Please try again.</string>
+    <string name="error_send_message">Failed to send message</string>
+</resources>
